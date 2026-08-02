@@ -1,0 +1,365 @@
+keys,zh_CN,en
+ui.start_game,开始游戏,Start Game
+ui.game_intro,游戏介绍,Game Info
+ui.settings,设置,Settings
+ui.continue_game,继续游戏,Continue
+ui.new_game,新游戏,New Game
+ui.back,返回,Back
+ui.back_home,返回首页,Back to Title
+ui.restart,重新开始,Restart
+ui.end_turn,结束回合,End Turn
+ui.leave_camp,离开营地,Leave Camp
+ui.node,节点,Node
+ui.hp,生命,HP
+ui.block,格挡,Block
+ui.ap,行动点,AP
+ui.supply,补给,Supply
+ui.gold,金币,Gold
+ui.draw_pile,抽牌堆,Draw Pile
+ui.discard_pile,弃牌堆,Discard Pile
+ui.not_started,未开始,Not Started
+ui.pre_battle_hp,战前 100,Pre-battle 100
+ui.select_enemy_hint,选择敌人作为目标。部分卡牌会自动指定前排、最低血或全体。,Select an enemy as target. Some cards target front line lowest HP or all enemies automatically.
+ui.game_intro_title,游戏介绍,Game Info
+ui.game_intro_body,"你将扮演亚历山大麾下的一名马其顿指挥官，率领小队穿过渡口、营地与山道，完成一场短流程卡牌战役。\n\n每场战斗抽牌、消耗行动点、选择敌人目标，并用补给、谋略和防守撑过敌人的攻势。","You are a Macedonian commander under Alexander leading a small force through fords camps and mountain passes in a short card campaign.\n\nDraw cards spend action points choose enemy targets and survive with supplies tactics and defense."
+ui.settings_title,设置,Settings
+ui.settings_body,设置功能将放在这里。后续可以加入音量、窗口模式、文字速度和画面缩放。,Settings will be configured here. Later this can include volume window mode text speed and display scaling.
+ui.settings.category.audio,音频,Audio
+ui.settings.category.display,显示,Display
+ui.settings.category.accessibility,辅助,Accessibility
+ui.settings.category.language,语言,Language
+ui.settings.apply,应用,Apply
+ui.settings.reset_defaults,恢复默认,Restore Defaults
+ui.settings.unsaved_title,未应用修改,Unsaved Changes
+ui.settings.unsaved_body,当前设置还有未应用的修改。,Some setting changes have not been applied.
+ui.settings.save_changes,保存更改,Save Changes
+ui.settings.discard_changes,放弃更改,Discard Changes
+ui.settings.cancel,取消,Cancel
+ui.settings.master_volume,主音量,Master Volume
+ui.settings.music_volume,音乐音量,Music Volume
+ui.settings.sfx_volume,音效音量,SFX Volume
+ui.settings.ambient_volume,环境音量,Ambient Volume
+ui.settings.mute,静音模式,Mute
+ui.settings.subtitles,字幕显示,Subtitles
+ui.settings.dialogue_voice,对话语音,Dialogue Voice
+ui.settings.output_device,输出设备,Output Device
+ui.settings.audio_quality,音频质量,Audio Quality
+ui.settings.display_mode,显示模式,Display Mode
+ui.settings.resolution,分辨率,Resolution
+ui.settings.vsync,垂直同步,VSync
+ui.settings.brightness,亮度,Brightness
+ui.settings.screen_shake,屏幕震动,Screen Shake
+ui.settings.font_size,字体大小,Font Size
+ui.settings.colorblind,色弱辅助,Colorblind Assist
+ui.settings.high_contrast_text,高对比度文字,High Contrast Text
+ui.settings.reduced_motion,减少动态效果,Reduce Motion
+ui.settings.hover_tooltips,鼠标悬停说明,Hover Tooltips
+ui.settings.language,语言,Language
+ui.language,语言,Language
+ui.language_current,当前语言：%s,Current Language: %s
+ui.language_zh_cn,简体中文,Simplified Chinese
+ui.language_en,English,English
+ui.language_switch_zh,切换为中文,Switch to Chinese
+ui.language_switch_en,切换为英文,Switch to English
+ui.choose_result,选择一个结果。,Choose a result.
+ui.intro.placeholder_title,序章,Prologue
+ui.intro.placeholder_body,王旗已经越过海峡，东岸的烟尘还未散去。你不是史书里的君王，而是一名奉命先行的马其顿指挥官。在第一场硬仗到来前，你得先整顿军阵、筹措补给，为全军抢下立足之地。,The royal banner has crossed the strait, and the smoke on the eastern shore has not yet cleared. You are not the king of the chronicles, but a Macedonian commander ordered ahead. Before the first hard battle arrives, you must order the line, gather supplies, and seize a foothold for the army.
+ui.intro.page_1,海峡彼岸，焦土尚热。残墙、哭声与未熄的火提醒你：这不是凯歌的开端，而是真正远征的开始。,Across the strait, the scorched earth is still warm. Broken walls, crying voices, and fires not yet spent remind you: this is not the opening of a triumph, but the true beginning of the campaign.
+ui.intro.page_2,夜幕压在营地上，长矛靠成一片黑林。军需官还在清点粮袋，士兵低声等令，而你得先让整支前队稳下来。,Night hangs over the camp, and the resting spears stand like a dark forest. Quartermasters still count grain sacks, soldiers wait in hushed voices, and you must steady the whole vanguard first.
+ui.intro.page_3,天将亮时，王旗终于向东展开。你会率先推进，夺下第一处立足点，也把全军带进这场战役的第一回合。,As dawn nears, the royal banner finally opens to the east. You will lead the first push, seize the first foothold, and bring the whole army into the opening turn of the campaign.
+ui.intro.continue,继续,Continue
+ui.intro.begin_battle,进入地图,Enter Map
+ui.intro.skip,跳过,Skip
+ui.battle_victory,战斗胜利,Battle Victory
+ui.campaign_victory,战役胜利,Campaign Victory
+ui.campaign_defeat,战役失败,Campaign Defeat
+ui.remaining_hp,剩余生命,Remaining HP
+ui.continue_march,继续行军,Continue March
+ui.campaign_victory_body,亚洲岸登陆点已经稳固，王旗东行的第一段路线完成。,The Asian shore landing is secured. The first leg of the royal banner's eastward march is complete.
+ui.campaign_defeat_body,指挥官倒下，远征军在此止步。你可以重新开始一局。,The commander falls and the expedition stops here. You can start again.
+ui.deck_count,牌组,Deck
+ui.cards_unit,张,cards
+ui.shop_gold_cost,金币,gold
+card.type.attack,进攻,Attack
+card.type.defense,防守,Defense
+card.type.support,补给,Supply
+card.type.strategy,谋略,Strategy
+card.type.default,卡牌,Card
+card.target.selected,目标,Target
+card.target.front,前排,Front
+card.target.lowest_hp,最低血,Lowest HP
+card.target.all,全体,All
+card.target.self,自身,Self
+card.target.auto,自动,Auto
+card.effect.consume_supply,耗补给 %d,Use Supply %d
+card.effect.damage,伤害 %d,Damage %d
+card.effect.all_damage,全体 %d,All %d
+card.effect.block,格挡 %d,Block %d
+card.effect.heal,回血 %d,Heal %d
+card.effect.draw,抽牌 %d,Draw %d
+card.effect.weak,削弱 %d,Weaken %d
+card.effect.ap,行动点 +%d,AP +%d
+card.effect.empower_next,强化下一张,Empower next
+card.effect.copy_next,复制下一张,Copy next
+card.effect.change_intent,改变意图,Change intent
+card.effect.default,战术行动,Tactical action
+card.state.empowered,下一张强化待命,Next card empowered
+card.state.copy_pending,将被复制,Will be copied
+card.state.unplayable,不可用：%s,Unavailable: %s
+enemy.hp_line,生命 %d/%d   格挡 %d,HP %d/%d   Block %d
+enemy.weak,攻势削弱 %d,Weakened %d
+enemy.default_name,敌人,Enemy
+enemy.default_intent,敌人正在观察战线,The enemy watches the line.
+enemy.rank.minion,小兵,Minion
+enemy.rank.leader,主将,Leader
+enemy.rank.elite,精英,Elite
+enemy.rank.boss,Boss,Boss
+battle.reason.over,战斗已结束,Battle is over
+battle.reason.invalid_hand,无效手牌,Invalid hand card
+battle.reason.missing_card,卡牌数据缺失,Missing card data
+battle.reason.no_ap,行动点不足,Not enough AP
+battle.reason.no_supply,补给不足,Not enough supply
+battle.reason.need_target,请选择目标,Choose a target
+battle.log.start,%s 开始。每回合 10 行动点，抽 %d 张牌。,%s begins. 10 AP each turn. Draw %d cards.
+battle.log.turn,第 %d 回合：抽牌并重新列阵。,Turn %d: draw cards and reform the line.
+battle.log.shuffle,弃牌堆洗回抽牌堆。,Discard pile shuffled into draw pile.
+battle.log.play,使用：%s。,Played: %s.
+battle.log.copy_resolve,传令复诵生效：这张牌再结算一次。,Repeated orders trigger: this card resolves again.
+battle.log.end_turn,结束回合，敌军开始行动。,End turn. The enemy moves.
+battle.log.consume_supply,消耗 %d 补给。,Spent %d supply.
+battle.log.block,获得 %d 格挡。,Gained %d block.
+battle.log.heal,恢复 %d 生命。,Recovered %d HP.
+battle.log.ap,获得 %d 临时行动点。,Gained %d temporary AP.
+battle.log.draw,抽 %d 张牌。,Draw %d cards.
+battle.log.weak,敌军攻势被削弱。,Enemy offensive weakened.
+battle.log.empower,下一张牌获得 +%d 强化。,Next card gains +%d empowerment.
+battle.log.copy_next,下一张牌将被复制。,Next card will be copied.
+battle.log.enemy_damage,%s 受到 %d 伤害。,%s takes %d damage.
+battle.log.enemy_defeated,%s 被击溃。,%s is routed.
+battle.log.intent_changed,敌人意图被改变。,Enemy intent changed.
+battle.intent.changed,%s被侦察牵制，正在重新判断战线,%s is pinned by scouts and reassessing the line.
+battle.log.enemy_block,%s 加强防线。,%s reinforces the line.
+battle.log.enemy_rally,%s 稳住敌军阵脚。,%s steadies the enemy formation.
+battle.log.enemy_debuff,%s 扰乱军令，下回合行动点减少。,%s disrupts orders. AP drops next turn.
+battle.log.player_damage,%s 造成 %d 伤害。,%s deals %d damage.
+battle.log.defeat,指挥官倒下，战役失败。,The commander falls. Campaign failed.
+battle.log.victory,敌军全灭，战斗胜利。,Enemy force destroyed. Battle won.
+battle.intent.default,敌人正在逼近,The enemy is closing in.
+campaign.title.alexander_demo,亚历山大东征示范战役,Alexander Campaign Demo
+campaign.commander.macedonian,马其顿指挥官,Macedonian Commander
+campaign.node.normal,渡口遭遇,Ford Encounter
+campaign.node.event,贵族谈判,Noble Negotiation
+campaign.node.shop,营地整备,Camp Preparation
+campaign.node.elite,山道伏击,Mountain Pass Ambush
+campaign.node.boss,河岸决战,Riverbank Decisive Battle
+campaign.node.victory,战役胜利,Campaign Victory
+campaign.notice.start,马其顿军列已经越过海峡。,The Macedonian column has crossed the strait.
+campaign.notice.high_hp,兵力保存良好：获得 20 金币和 1 补给。,Forces preserved: gain 20 gold and 1 supply.
+campaign.notice.low_hp,队列损耗严重：下一战少抽 1 张牌，敌人首回合更激进。,Heavy losses: draw 1 fewer card next battle and enemies start more aggressively.
+campaign.notice.mid_hp,战线尚稳：获得 10 金币。,Line remains stable: gain 10 gold.
+campaign.preview.high_hp,高剩余生命：下一节点前奖励金币和补给。,High remaining HP: gain gold and supply before the next node.
+campaign.preview.low_hp,低剩余生命：下一战会少抽牌，敌人更激进。,Low remaining HP: draw fewer cards next battle and enemies are more aggressive.
+campaign.preview.mid_hp,中等损耗：获得少量金币。,Moderate losses: gain a little gold.
+campaign.notice.effect_applied,选择已生效。,Choice applied.
+campaign.notice.no_gold,金币不足。,Not enough gold.
+campaign.notice.card_added,新卡已经加入牌组。,New card added to deck.
+campaign.notice.card_upgraded,%s 已升级。,%s upgraded.
+campaign.notice.no_upgrade,没有可升级卡。,No upgradeable card.
+campaign.notice.supply_bought,补给车重新装满。,Supply cart refilled.
+campaign.notice.recovered,军医整队完成，下一战惩罚已清除。,Medics complete treatment. Next battle penalty cleared.
+battle.name.normal_ford,渡口遭遇,Ford Encounter
+battle.name.elite_pass,山道伏击,Mountain Pass Ambush
+battle.name.boss_river,河岸决战,Riverbank Decisive Battle
+card.sarissa_thrust.name,萨里沙刺击,Sarissa Thrust
+card.sarissa_thrust.desc,长矛先到，命令随后。,The long spear arrives before the order.
+card.companion_charge.name,伙伴骑兵突击,Companion Cavalry Charge
+card.companion_charge.desc,左翼扬尘，骑枪压低。,Dust rises on the left as lances lower.
+card.phalanx_push.name,方阵推进,Phalanx Advance
+card.phalanx_push.desc,长矛如林，稳步逼近。,Spears like a forest advance step by step.
+card.javelin_volley.name,投枪齐射,Javelin Volley
+card.javelin_volley.desc,轻兵在河雾里同时出手。,Light troops strike together in the river mist.
+card.flank_maneuver.name,侧翼包抄,Flanking Maneuver
+card.flank_maneuver.desc,绕过盾墙，切向乱线。,Move around the shield wall and cut into disorder.
+card.ford_feint.name,渡河佯攻,Ford Feint
+card.ford_feint.desc,先让对岸看见错误的旗。,First show the far bank the wrong banner.
+card.pursuit_lowest.name,追击溃兵,Pursue the Routed
+card.pursuit_lowest.desc,阵脚一散，骑兵便不再等待。,Once the line breaks the cavalry stops waiting.
+card.shield_wall.name,盾墙稳线,Shield Wall
+card.shield_wall.desc,铜盾相扣，号角压低。,Bronze shields lock as horns fall low.
+card.sarissa_brace.name,长矛拒马,Sarissa Brace
+card.sarissa_brace.desc,前排跪矛，后排顶进。,The front kneels with spears while the rear presses in.
+card.hold_line.name,坚守阵线,Hold the Line
+card.hold_line.desc,后队递上水袋，前队不退。,The rear passes water while the front refuses to yield.
+card.camp_order.name,鼓舞军心,Rally the Camp
+card.camp_order.desc,把恐惧交给鼓声处理。,Let the drums handle fear.
+card.wagon_rations.name,辎重整顿,Wagon Rations
+card.wagon_rations.desc,粮袋重新扎紧，伤兵回到队列。,Grain bags are tied tight and wounded return to line.
+card.signal_horn.name,号角传令,Signal Horn
+card.signal_horn.desc,号声越过盾缘，命令抵达后队。,The horn crosses the shield rim and orders reach the rear.
+card.supply_push.name,补给前送,Forward Supplies
+card.supply_push.desc,车轮压过泥地，下一击更重。,Wheels cross the mud and the next strike lands harder.
+card.field_medic.name,随军医护,Field Medic
+card.field_medic.desc,伤口包好，队列继续向前。,Wounds are bound and the line moves on.
+card.reserve_line.name,预备队接替,Reserve Line
+card.reserve_line.desc,疲兵退下，预备队填上缺口。,Tired men fall back as reserves fill the gap.
+card.war_council.name,战前军议,War Council
+card.war_council.desc,地图展开，争论只持续一盏灯。,Maps unfold and debate lasts one lamp.
+card.scout_pass.name,狭道侦察,Pass Scouting
+card.scout_pass.desc,斥候带回一把湿泥。,A scout returns with a handful of wet mud.
+card.dust_screen.name,扬尘疑兵,Dust Screen
+card.dust_screen.desc,看似援军，实际只是风。,It looks like reinforcements but is only wind.
+card.copy_orders.name,传令复诵,Repeated Orders
+card.copy_orders.desc,同一道军令，传到两个方向。,One order travels in two directions.
+card.satrap_map.name,总督地图,Satrap Map
+card.satrap_map.desc,敌人的粮道画在羊皮上。,The enemy supply road is drawn on hide.
+card.forced_march.name,急行军,Forced March
+card.forced_march.desc,少睡一刻，先占一段路。,Sleep less and take the road first.
+card.upgrade_suffix,+,+
+card.upgrade_desc_suffix, 升级后更适合关键回合。, Better for decisive turns after upgrade.
+enemy.persian_archer.name,波斯弓手,Persian Archer
+enemy.persian_archer.desc,河岸轻兵，擅长消耗。,Light troops on the riverbank skilled at attrition.
+enemy.persian_archer.intent.0,波斯弓手正在整理弓弦,The Persian archer adjusts his bowstring.
+enemy.persian_archer.intent.1,弓手瞄向没有盾的空隙,The archer aims at a gap without shields.
+enemy.persian_archer.intent.2,弓手退到芦苇后方,The archer falls back behind reeds.
+enemy.mercenary_hoplite.name,雇佣重步兵,Mercenary Hoplite
+enemy.mercenary_hoplite.desc,铜盾厚重，推进缓慢。,Heavy bronze shields make their advance slow.
+enemy.mercenary_hoplite.intent.0,雇佣重步兵举盾前压,The mercenary hoplite raises shields and presses.
+enemy.mercenary_hoplite.intent.1,重步兵正在寻找枪阵缝隙,The hoplite searches for a gap in the spear line.
+enemy.mercenary_hoplite.intent.2,重步兵稳住雇佣兵阵脚,The hoplite steadies the mercenary line.
+enemy.river_warlord.name,河岸督军,River Warlord
+enemy.river_warlord.desc,守着渡口的地方军官。,A local officer guarding the ford.
+enemy.river_warlord.intent.0,敌方督军挥旗催促冲锋,The enemy warlord waves a banner to urge a charge.
+enemy.river_warlord.intent.1,河岸督军召回散乱小队,The river warlord recalls scattered squads.
+enemy.river_warlord.intent.2,督军让传令兵扰乱旗语,The warlord sends messengers to disrupt signals.
+enemy.mountain_veteran.name,山道精锐,Mountain Veteran
+enemy.mountain_veteran.desc,熟悉狭路和伏击节奏。,Veterans of narrow roads and ambush timing.
+enemy.mountain_veteran.intent.0,山道精锐正在寻找突破口,The mountain veterans search for a breakthrough.
+enemy.mountain_veteran.intent.1,山道精锐据守碎石坡,The mountain veterans hold a scree slope.
+enemy.mountain_veteran.intent.2,精锐小队准备短促冲锋,The elite squad prepares a short charge.
+enemy.mountain_veteran.intent.3,山路回声扰乱军令,Mountain echoes disrupt orders.
+enemy.border_satrap.name,边境总督,Border Satrap
+enemy.border_satrap.desc,不是帝国最强的将军，但很会拖住远征军。,Not the empire's strongest general but skilled at delaying expeditions.
+enemy.border_satrap.intent.0,边境总督冷静观察战线,The border satrap calmly observes the line.
+enemy.border_satrap.intent.1,总督亲卫重新列阵,The satrap's guards reform.
+enemy.border_satrap.intent.2,总督下令全线压上,The satrap orders a full advance.
+enemy.border_satrap.intent.3,总督派骑手切断传令路线,The satrap sends riders to cut messenger routes.
+event.rain_ford.name,雨后渡口,Rain-Soaked Ford
+event.rain_ford.desc,河水上涨，辎重车陷在泥里。斥候说上游有浅滩。,The river rises and a wagon sinks in mud. Scouts report shallows upstream.
+event.rain_ford.option.0.name,抢修渡桥,Repair the ford bridge
+event.rain_ford.option.0.text,消耗 1 补给，获得 25 金币。,Spend 1 supply and gain 25 gold.
+event.rain_ford.option.1.name,绕行浅滩,Detour through shallows
+event.rain_ford.option.1.text,下一战少抽 1 张牌，但获得 2 补给。,Draw 1 fewer card next battle but gain 2 supply.
+event.noble_gift.name,地方贵族的献礼,Gift from a Local Noble
+event.noble_gift.desc,一名小亚细亚贵族带来酒、马和过于恭敬的笑容。,An Anatolian noble arrives with wine horses and an overly respectful smile.
+event.noble_gift.option.0.name,收下贡礼,Accept the tribute
+event.noble_gift.option.0.text,获得 30 金币，下一战敌人第一回合更激进。,Gain 30 gold. Enemies start more aggressively next battle.
+event.noble_gift.option.1.name,只取粮草,Take only grain
+event.noble_gift.option.1.text,获得 2 补给。,Gain 2 supply.
+event.lost_baggage.name,迷失的辎重车,Lost Baggage Wagon
+event.lost_baggage.desc,一辆辎重车在夜色里偏离队列，车夫声称听见了波斯骑兵。,A wagon strays in the night. The driver claims he heard Persian cavalry.
+event.lost_baggage.option.0.name,派骑兵找回,Send cavalry to recover it
+event.lost_baggage.option.0.text,获得 2 补给。,Gain 2 supply.
+event.lost_baggage.option.1.name,放弃拖慢的车,Abandon the slow wagon
+event.lost_baggage.option.1.text,获得 18 金币，移除下一战惩罚。,Gain 18 gold and clear next battle penalty.
+event.night_council.name,夜间军议,Night Council
+event.night_council.desc,将校们围着羊皮地图争论，灯油快烧完了。,Officers argue over a hide map as lamp oil runs low.
+event.night_council.option.0.name,细化战术,Refine tactics
+event.night_council.option.0.text,升级牌组中第一张可升级卡。,Upgrade the first upgradeable card in your deck.
+event.night_council.option.1.name,鼓舞军心,Rally morale
+event.night_council.option.1.text,获得一张鼓舞军心并获得 1 补给。,Gain Rally the Camp and 1 supply.
+event.pass_scouting.name,狭道侦察,Pass Scouting
+event.pass_scouting.desc,山路只容两队并行，崖壁上有新踏出的碎石痕迹。,The mountain road fits only two files. Fresh broken stones mark the cliff.
+event.pass_scouting.option.0.name,提前布置斥候,Place scouts early
+event.pass_scouting.option.0.text,获得一张狭道侦察。,Gain Pass Scouting.
+event.pass_scouting.option.1.name,强行急进,Force the march
+event.pass_scouting.option.1.text,获得 35 金币，下一战少抽 1 张牌。,Gain 35 gold and draw 1 fewer card next battle.
+shop.name,前线整备,Forward Camp
+shop.desc,军需官把羊皮账册摊在箱盖上。海峡渡船正在远处等待。,The quartermaster spreads a hide ledger on a crate. Strait ferries wait in the distance.
+shop.buy.flank_maneuver,购买：侧翼包抄,Buy: Flanking Maneuver
+shop.buy.field_medic,购买：随军医护,Buy: Field Medic
+shop.buy.scout_pass,购买：狭道侦察,Buy: Pass Scouting
+shop.buy.pursuit_lowest,购买：追击溃兵,Buy: Pursue the Routed
+shop.service.upgrade.name,升级一张牌,Upgrade a Card
+shop.service.upgrade.text,把牌组中第一张未升级卡变为升级版。,Upgrade the first non-upgraded card in the deck.
+shop.service.supply.name,购买补给,Buy Supplies
+shop.service.supply.text,获得 2 补给。,Gain 2 supply.
+shop.service.recover.name,军医整队,Field Treatment
+shop.service.recover.text,清除下一战惩罚，并记录一次战前恢复。,Clear next battle penalty and record a pre-battle recovery.
+campaign.title.chapter_1,王旗东行,Royal Banner Eastward
+campaign.node.royal_muster,王都集结,Royal Muster
+campaign.node.coastal_march,沿岸行军,Coastal March
+campaign.node.forward_camp,前线整备,Forward Camp
+campaign.node.strait_outpost,海峡前哨,Strait Outpost
+campaign.node.crossing_preparation,渡航准备,Crossing Preparation
+campaign.node.asian_shore_landing,亚洲岸登陆,Asian Shore Landing
+campaign.preview.type.battle,普通战斗,Normal Battle
+campaign.preview.type.elite,精英战斗,Elite Battle
+campaign.preview.type.boss,Boss 战,Boss Battle
+campaign.preview.type.event,事件节点,Event Node
+campaign.preview.type.shop,商店 / 整备,Shop / Preparation
+campaign.preview.type.victory,战役终点,Campaign Finale
+campaign.preview.coastal_march,前队已经沿岸展开。先打掉这支守军，才能让后续辎重安全推进。,The vanguard has deployed along the coast. Break this force first so the baggage train can advance safely.
+campaign.preview.rain_ford,一场短暂停顿让你有机会重新分配补给。选得稳，后面的战斗会轻松很多。,A brief halt lets you reassign supplies. Choose well, and the battles ahead will be far easier.
+campaign.preview.forward_camp,军需官已经摊开账册。你可以补充卡牌、升级战术，或在下一战前稳住损耗。,The quartermaster has opened the ledger. Add cards, improve tactics, or steady losses before the next fight.
+campaign.preview.strait_outpost,海峡前哨还在顽抗，这里会是一场更硬的交锋。打穿它，东岸就真正打开了。,The strait outpost still resists. This one will be a harder clash. Break through here, and the eastern shore truly opens.
+campaign.preview.asian_shore_landing,登陆点前的守将已经列阵。这一战结束后，整段东进路线就能站稳脚跟。,The warden at the landing site has formed the line. Win here, and the whole eastward advance gains its footing.
+battle.name.coastal_march,沿岸行军,Coastal March
+battle.name.strait_outpost,海峡前哨,Strait Outpost
+battle.name.asian_shore_landing,亚洲岸登陆,Asian Shore Landing
+enemy.coastal_scout.name,沿岸斥候,Coastal Scout
+enemy.coastal_scout.desc,熟悉海岸小路，善于拖慢行军。,Familiar with coastal paths and skilled at slowing a march.
+enemy.coastal_scout.intent.0,沿岸斥候从橄榄林间射击,The coastal scout fires from the olive grove.
+enemy.coastal_scout.intent.1,斥候扰乱前队传令,The scout disrupts orders in the vanguard.
+enemy.coastal_scout.intent.2,斥候退到岩石后方,The scout falls back behind rocks.
+enemy.road_guard.name,古道守卫,Road Guard
+enemy.road_guard.desc,守住沿岸古道的重装步兵。,Heavy infantry holding the coastal road.
+enemy.road_guard.intent.0,古道守卫举盾堵住道路,The road guard raises shields and blocks the road.
+enemy.road_guard.intent.1,守卫向枪阵缝隙压上,The guard presses into a gap in the spear line.
+enemy.road_guard.intent.2,守卫稳住沿岸防线,The guard steadies the coastal line.
+enemy.dock_hoplite.name,码头重步兵,Dock Hoplite
+enemy.dock_hoplite.desc,铜盾堵在码头石阶前。,Bronze shields block the dock steps.
+enemy.dock_hoplite.intent.0,码头重步兵收紧盾墙,The dock hoplite tightens the shield wall.
+enemy.dock_hoplite.intent.1,重步兵沿木栈桥突进,The hoplite advances along the wooden pier.
+enemy.dock_hoplite.intent.2,重步兵召回散开的守卫,The hoplite recalls scattered guards.
+enemy.signal_captain.name,前哨旗官,Signal Captain
+enemy.signal_captain.desc,用旗语指挥海峡前哨的防线。,Commands the strait outpost with signal flags.
+enemy.signal_captain.intent.0,前哨旗官扰乱渡口旗语,The signal captain disrupts crossing signals.
+enemy.signal_captain.intent.1,旗官命令前哨反击,The captain orders the outpost to counterattack.
+enemy.signal_captain.intent.2,旗官重新整合码头守军,The captain reforms the dock guards.
+enemy.signal_captain.intent.3,前哨旗官下令短促冲锋,The signal captain orders a sharp charge.
+enemy.landing_satrap_guard.name,登陆守备官,Landing Warden
+enemy.landing_satrap_guard.desc,守在亚洲岸登陆点前的地方军官。,A local officer guarding the Asian shore landing.
+enemy.landing_satrap_guard.intent.0,登陆守备官试探新登陆的阵线,The landing warden tests the newly landed line.
+enemy.landing_satrap_guard.intent.1,守备官召集岸上守军,The warden rallies the shore guards.
+enemy.landing_satrap_guard.intent.2,守备官切断码头传令路线,The warden cuts the dock messenger route.
+enemy.landing_satrap_guard.intent.3,守备官下令全线压上,The warden orders a full advance.
+event.royal_muster.name,王都集结,Royal Muster
+event.royal_muster.desc,王旗下，军需官和将校等待你的第一道命令。远征队即将沿北爱琴海东行。,Beneath the royal banner quartermasters and officers await your first order. The column is about to march east along the northern Aegean.
+event.royal_muster.option.0.name,整备辎重,Prepare the baggage train
+event.royal_muster.option.0.text,获得 2 补给。,Gain 2 supply.
+event.royal_muster.option.1.name,鼓舞军心,Rally morale
+event.royal_muster.option.1.text,获得一张鼓舞军心，并获得 15 金币。,Gain Rally the Camp and 15 gold.
+event.crossing_preparation.name,渡航准备,Crossing Preparation
+event.crossing_preparation.desc,海峡风向正在改变。船匠催促士兵装载圆盾、长矛和最后一批粮袋。,The strait wind is turning. Shipwrights urge soldiers to load shields spears and the last grain sacks.
+event.crossing_preparation.option.0.name,等待顺风,Wait for a fair wind
+event.crossing_preparation.option.0.text,下一战多带 1 补给，并清除下一战惩罚。,Gain 1 supply and clear the next battle penalty.
+event.crossing_preparation.option.1.name,趁夜装船,Load ships by night
+event.crossing_preparation.option.1.text,获得 35 金币，但下一战少抽 1 张牌。,Gain 35 gold but draw 1 fewer card next battle.
+ui.settings.option.display.windowed,窗口,Windowed
+ui.settings.option.display.fullscreen,全屏,Fullscreen
+ui.settings.option.display.borderless,无边框窗口,Borderless Window
+ui.settings.option.language.system,跟随系统,Follow System
+ui.settings.option.language.zh_cn,简体中文,Simplified Chinese
+ui.settings.option.language.en,English,English
+ui.settings.option.language.ja,日本語,Japanese
+ui.settings.option.language.ko,한국어,Korean
+ui.settings.option.language.zh_tw,繁體中文,Traditional Chinese
+ui.settings.option.output.default,默认设备,Default Device
+ui.settings.option.output.speakers,扬声器,Speakers
+ui.settings.option.output.headphones,耳机,Headphones
+ui.settings.option.audio_quality.standard,标准,Standard
+ui.settings.option.audio_quality.high,高,High
+ui.settings.option.audio_quality.low_latency,低延迟,Low Latency
+ui.settings.option.font_size.standard,标准,Standard
+ui.settings.option.font_size.large,大,Large
+ui.settings.option.font_size.extra_large,特大,Extra Large

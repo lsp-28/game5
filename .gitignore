@@ -1,0 +1,6 @@
+.env.local
+.env.image.local
+.godot/
+builds/
+logs/
+*.lnk
